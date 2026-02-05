@@ -19,8 +19,10 @@ TECH STACK
 - MediaPipe:
   - Face Landmarker
   - Hand Landmarker
+  - Pose Landmarker
   - Gesture Recognizer (optional helper)
 - OpenCV (or equivalent) for camera + display
+- Numpy for pose calculation from landmarks
 
 ---
 
@@ -93,7 +95,7 @@ Pose must be stable for N frames before switching.
 
 ---
 
-REQUIRED POSE SET
+Example POSE SET
 
 Implement the following poses as first-class PoseRule objects.
 
@@ -134,11 +136,11 @@ Vibe: self-satisfied
 - Relaxed brows
 Vibe: innocent joy
 
-6) menace
-- Wide grin + brow lowered
-- Eyes focused forward
-- Low blink rate
-Vibe: villain energy
+6) nerd
+- Slight forward head posture
+- Focused or wide-eyed gaze
+- Small, eager smile
+Vibe: dorky / over-eager
 
 7) confused
 - Head tilt left or right
